@@ -1,0 +1,17 @@
+<script type="text/javascript">
+    function loadEvents() {
+        var mailString;
+        function updateMailString() {
+            mailString = '?subject=' + encodeURIComponent($('#name').val())
+                + '&body=' + encodeURIComponent($('#email').val())
+				+ '&body=' + encodeURIComponent($('#datetime').val())
+				+ '&body=' + encodeURIComponent($('#select1').val();
+            $('#mail-link').attr('href',  'mailto:tokisothammo@gmail.com' + mailString);
+        }
+        $( "#name" ).focusout(function() { updateMailString(); });
+        $( "#email" ).focusout(function() { updateMailString(); });
+		 $( "#datetime" ).focusout(function() { updateMailString(); });
+        $( "#Select" ).focusout(function() { updateMailString(); });
+        updateMailString();
+    }
+</script>
