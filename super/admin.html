@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Admin Panel</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  <h1>Admin Inventory Panel</h1>
+</header>
+
+<div class="container">
+  <h2>Add New Product</h2>
+  <div class="form-group">
+    <input type="text" id="productName" placeholder="Product Name" />
+    <input type="text" id="productCategory" placeholder="Category (e.g. fruits)" />
+    <input type="number" id="productPrice" placeholder="Price" />
+    <input type="number" id="productStock" placeholder="Stock" />
+    <input type="text" id="productImage" placeholder="Image URL" />
+    <button onclick="addProduct()">Add Product</button>
+  </div>
+
+  <h2>Current Inventory</h2>
+  <div id="adminProducts" class="product-list"></div>
+</div>
+
+<script src="script.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>

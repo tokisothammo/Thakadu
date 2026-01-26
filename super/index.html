@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Supermarket & Offsales</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  <h1>Supermarket & Offsales</h1>
+</header>
+
+<div class="container">
+  <div class="form-group">
+    <label for="category">Select Product Category:</label>
+    <select id="category">
+      <option value="">-- All Categories --</option>
+      <option value="fruits">Fruits</option>
+      <option value="vegetables">Vegetables</option>
+      <option value="beverages">Beverages</option>
+      <option value="offsale">Offsale Products</option>
+    </select>
+  </div>
+
+  <div class="form-group">
+    <label for="search">Search for a Product:</label>
+    <input type="text" id="search" placeholder="Type product name...">
+  </div>
+
+  <div id="products" class="product-list"></div>
+  <div id="noResults" class="no-results" style="display: none;">No products found.</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
